@@ -1,3 +1,25 @@
+## 9.1.0 (2026-11-20)
+
+### Features
+
+* raise backup_retention_days default to 30 days 25c8e36
+
+### Continuous Integration
+
+* **release:** drop semantic-release-slack-bot, the receiver posts releases 463699a
+
+### Miscellaneous Chores
+
+* **deps:** ⬆️ update tools 🔗 ba60bfa
+* **deps:** update dependency opentofu to v1.13.0 be4de6e
+* **deps:** update dependency opentofu to v1.13.1 634110f
+* **deps:** update dependency opentofu to v1.13.2 e7be9ca
+* **deps:** update dependency opentofu to v1.13.9 db452a5
+* **deps:** update dependency terraform-docs to v0.25.1 1962ba7
+* **deps:** update dependency tflint to v0.65.0 870a34e
+* **deps:** update dependency tflint to v0.66.0 386a391
+* **deps:** update pre-commit hook crate-ci/committed to v1.1.12 b81be81
+
 ## 9.0.0 (2026-08-25)
 
 ### ⚠ BREAKING CHANGES
