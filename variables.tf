@@ -104,9 +104,13 @@ variable "public_network_access_enabled" {
 }
 
 variable "backup_retention_days" {
-  description = "Backup retention days for the PostgreSQL Flexible server. Value should be between 7 and 35 days."
+  description = "Backup retention days for the PostgreSQL Flexible server. Value has to be between `7` and `35`. Defaults to `30` days. Passing `null` falls back to the service default (`7` days) on creation and keeps the current value on an existing server, not `30`."
   type        = number
-  default     = 7
+  default     = 30
+  validation {
+    condition     = var.backup_retention_days == null || (var.backup_retention_days >= 7 && var.backup_retention_days <= 35)
+    error_message = "The `backup_retention_days` value must be between 7 and 35 days."
+  }
 }
 
 variable "geo_redundant_backup_enabled" {
